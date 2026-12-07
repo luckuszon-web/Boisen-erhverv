@@ -402,6 +402,43 @@ p{ margin: 0 0 1em; color: var(--ink-soft); }
 .wanted-list li strong{ color: var(--ink); }
 .wanted-list li:last-child{ border-bottom: none; }
 
+/* FAQ */
+.faq-list{
+  max-width: 76ch;
+  margin-top: 40px;
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+.faq-item{
+  background: var(--paper);
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  padding: 4px 20px;
+}
+.faq-item + .faq-item{ margin-top: 10px; }
+.faq-item summary{
+  list-style: none;
+  cursor: pointer;
+  padding: 18px 32px 18px 0;
+  font-weight: 700;
+  font-size: 1rem;
+  position: relative;
+}
+.faq-item summary::-webkit-details-marker{ display: none; }
+.faq-item summary::after{
+  content: "+";
+  position: absolute;
+  right: 0;
+  top: 18px;
+  font-size: 1.3rem;
+  font-weight: 400;
+  color: var(--brand);
+  transition: transform .15s ease;
+}
+.faq-item[open] summary::after{ content: "−"; }
+.faq-item p{ padding-bottom: 18px; margin: -4px 0 0; font-size: .95rem; }
+
 /* Contact */
 .contact-inner{
   display: grid;
